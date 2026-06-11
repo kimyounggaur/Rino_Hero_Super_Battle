@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>하모니 타워: 코드 히어로 배틀 — 디지털 게임</title>
+    <meta name="description" content="음정 벽을 고르고 코드 층을 올리며 타워를 오르는 음악이론 배틀 — 2~4인 핫시트 디지털 게임" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <!-- ================= 시작 화면 오버레이 ================= -->
+    <div id="startScreen" class="start-screen" role="dialog" aria-label="게임 설정">
+      <div class="speedlines" aria-hidden="true"></div>
+      <div class="start-inner">
+        <header class="game-logo" aria-label="하모니 타워: 코드 히어로 배틀">
+          <span class="logo-burst" aria-hidden="true"></span>
+          <h1 class="logo-main">하모니 타워</h1>
+          <p class="logo-ribbon">코드 히어로 배틀</p>
+        </header>
+
+        <div id="resumeBox" class="resume-box" hidden>
+          <p id="resumeText">진행 중이던 게임이 있습니다.</p>
+          <div class="row">
+            <button id="resumeBtn" class="btn btn-primary" type="button">이어하기</button>
+            <button id="discardSaveBtn" class="btn" type="button">새 게임</button>
+          </div>
+        </div>
+
+        <div class="setup-grid">
+          <section class="setup-block" aria-labelledby="setupPlayersTitle">
+            <h2 id="setupPlayersTitle">① 히어로 등록</h2>
+            <div id="playerCountRow" class="seg-row" role="group" aria-label="플레이어 수"></div>
+            <div id="playerRows" class="player-rows"></div>
+          </section>
+
+          <section class="setup-block" aria-labelledby="setupModeTitle">
+            <h2 id="setupModeTitle">② 모드 선택</h2>
+            <div id="modeCards" class="mode-cards"></div>
+          </section>
+
+          <section class="setup-block" aria-labelledby="setupBoardTitle">
+            <h2 id="setupBoardTitle">③ 시작 보드</h2>
+            <div id="boardChips" class="board-chips"></div>
+          </section>
+        </div>
+
+        <div class="start-actions">
+          <button id="howToBtn" class="btn" type="button">게임 방법</button>
+          <button id="startBtn" class="btn btn-primary btn-big" type="button">게임 시작!</button>
+        </div>
+        <p class="start-foot">바닐라 HTML/CSS/JS · 핫시트 2~4인 · 화면을 차례로 넘기며 플레이하세요</p>
+      </div>
+    </div>
+
+    <!-- ================= 게임 화면 ================= -->
+    <div id="gameScreen" class="game-screen" hidden>
+      <!-- 좌측: 플레이어 패널 -->
+      <aside id="playersPanel" class="players-panel" aria-label="플레이어 현황"></aside>
+
+      <!-- 중앙: 타워 뷰 -->
+      <main class="tower-area" aria-label="하모니 타워">
+        <div class="sky" aria-hidden="true"></div>
+        <div id="skyline" class="skyline" aria-hidden="true"></div>
+
+        <div class="wobble-wrap" aria-label="흔들림 게이지">
+          <span class="wobble-label">흔들림</span>
+          <div id="wobbleMeter" class="wobble-meter" role="meter" aria-valuemin="0">
+            <div id="wobbleFill" class="wobble-fill"></div>
+          </div>
+          <span id="wobbleText" class="wobble-text">0 / 4</span>
+        </div>
+
+        <div id="towerViewport" class="tower-viewport" tabindex="0" aria-label="타워 (휠로 위아래 구경)">
+          <div id="towerScene" class="tower-scene">
+            <div id="tower" class="tower"></div>
+            <div id="baseBoard" class="base-board"></div>
+            <div id="heroLayer" class="hero-layer" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="tower-controls">
+          <label class="zoom-label">🔍
+            <input id="zoomRange" type="range" min="0.5" max="1.25" step="0.05" value="1" aria-label="타워 줌" />
+          </label>
+          <button id="focusMeBtn" class="btn btn-mini" type="button">내 위치로</button>
+        </div>
+      </main>
+
+      <!-- 우측: 턴 패널 -->
+      <aside id="turnPanel" class="turn-panel" aria-label="턴 진행">
+        <div class="turn-head">
+          <span id="turnBadgePlayer" class="turn-player">—</span>
+          <span id="deckInfo" class="deck-info">덱 0장</span>
+        </div>
+        <ol id="phaseTracker" class="phase-tracker" aria-label="턴 10단계"></ol>
+        <div id="actionArea" class="action-area" aria-live="polite"></div>
+        <details id="logBox" class="log-box" open>
+          <summary>게임 로그</summary>
+          <ul id="logList" class="log-list" aria-live="polite"></ul>
+        </details>
+      </aside>
+
+      <!-- 상단 HUD -->
+      <div class="hud" role="toolbar" aria-label="게임 도구">
+        <button id="refCardBtn" class="btn btn-mini" type="button" title="벽 공식 참고 카드">📖 참고 카드</button>
+        <button id="helpBtn" class="btn btn-mini" type="button" title="게임 방법">❓ 방법</button>
+        <button id="muteBtn" class="btn btn-mini" type="button" aria-pressed="false" title="효과음 켜기/끄기">🔊</button>
+        <button id="quitBtn" class="btn btn-mini" type="button" title="설정 화면으로">⏏ 그만두기</button>
+      </div>
+    </div>
+
+    <!-- ================= 연출/오버레이 레이어 ================= -->
+    <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+
+    <div id="diceOverlay" class="overlay dice-overlay" hidden>
+      <div class="dice-stage">
+        <div id="diceCube" class="dice-cube"></div>
+        <p id="diceCaption" class="dice-caption">멜로디 주사위!</p>
+      </div>
+    </div>
+
+    <div id="battleOverlay" class="overlay battle-overlay" hidden></div>
+
+    <div id="endOverlay" class="overlay end-overlay" hidden></div>
+
+    <div id="helpModal" class="overlay modal-overlay" hidden></div>
+
+    <div id="refCardModal" class="overlay modal-overlay" hidden></div>
+
+    <script src="game-data.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="15" y="55" width="180" height="180" rx="8" fill="#FFFFFF" stroke="#1D211F"/>
+<rect x="25" y="70" width="160" height="26" rx="5" fill="#2F8F83"/>
+<text x="105.00" y="86.00" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle" font-family="Malgun Gothic, Arial">하모니 타워</text>
+<text x="105.00" y="94.00" font-size="6" font-weight="800" fill="#FFFFFF" text-anchor="middle" font-family="Malgun Gothic, Arial">코드 히어로 배틀</text>
+<text x="105.00" y="118.00" font-size="5.2" font-weight="700" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">음정 벽을 세우고 코드 층을 올려라</text>
+<rect x="65" y="145" width="22" height="34" rx="3" fill="#FFFFFF" stroke="#1D211F"/>
+<text x="76.00" y="164.00" font-size="7" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">M3</text>
+<rect x="93" y="155" width="22" height="34" rx="3" fill="#FFFFFF" stroke="#1D211F"/>
+<text x="104.00" y="174.00" font-size="7" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">P5</text>
+<rect x="121" y="165" width="22" height="34" rx="3" fill="#FFFFFF" stroke="#1D211F"/>
+<text x="132.00" y="184.00" font-size="7" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">m7</text>
+<text x="105.00" y="218.00" font-size="4" font-weight="400" fill="#66706B" text-anchor="middle" font-family="Malgun Gothic, Arial">2~4명 · 20~35분 · 초등 고학년 이상</text>
+</svg>

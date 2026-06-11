@@ -1,0 +1,49 @@
+﻿ID,카드종류,유형,앞면문제,정답/코드명,구성음,필요벽,앞면벽표시,난이도,해설
+INT-01,음정층,INT,C에서 E까지의 음정은?,장3도,,M3,3도벽,★,M3 장3도
+INT-02,음정층,INT,A에서 C까지의 음정은?,단3도,,m3,3도벽,★,m3 단3도
+INT-03,음정층,INT,C에서 G까지의 음정은?,완전5도,,P5,5도벽,★,P5 완전5도
+INT-04,음정층,INT,B에서 F까지의 음정은?,감5도,,d5,5도벽,★★,d5 감5도
+INT-05,음정층,INT,C에서 G#까지의 음정은?,증5도,,A5,5도벽,★★,A5 증5도
+INT-06,음정층,INT,G에서 F까지의 음정은?,단7도,,m7,7도벽,★★,m7 단7도
+INT-07,음정층,INT,C에서 B까지의 음정은?,장7도,,M7,7도벽,★★,M7 장7도
+INT-08,음정층,INT,E에서 G까지의 음정은?,단3도,,m3,3도벽,★,m3 단3도
+INT-09,음정층,INT,F에서 A까지의 음정은?,장3도,,M3,3도벽,★,M3 장3도
+INT-10,음정층,INT,D에서 A까지의 음정은?,완전5도,,P5,5도벽,★,P5 완전5도
+INT-11,음정층,INT,F#에서 C까지의 음정은?,감5도,,d5,5도벽,★★,d5 감5도
+INT-12,음정층,INT,Bb에서 A까지의 음정은?,장7도,,M7,7도벽,★★,M7 장7도
+TRI-01,3화음층,TRI,C Major의 구성음은?,C Major,C-E-G,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+TRI-02,3화음층,TRI,G Major의 구성음은?,G Major,G-B-D,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+TRI-03,3화음층,TRI,F Major의 구성음은?,F Major,F-A-C,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+TRI-04,3화음층,TRI,D Major의 구성음은?,D Major,D-F#-A,M3 + P5,3도벽 + 5도벽,★★,"M3 장3도, P5 완전5도"
+TRI-05,3화음층,TRI,Bb Major의 구성음은?,Bb Major,Bb-D-F,M3 + P5,3도벽 + 5도벽,★★,"M3 장3도, P5 완전5도"
+TRI-06,3화음층,TRI,A Major의 구성음은?,A Major,A-C#-E,M3 + P5,3도벽 + 5도벽,★★,"M3 장3도, P5 완전5도"
+TRI-07,3화음층,TRI,A minor의 구성음은?,A minor,A-C-E,m3 + P5,3도벽 + 5도벽,★,"m3 단3도, P5 완전5도"
+TRI-08,3화음층,TRI,D minor의 구성음은?,D minor,D-F-A,m3 + P5,3도벽 + 5도벽,★,"m3 단3도, P5 완전5도"
+TRI-09,3화음층,TRI,E minor의 구성음은?,E minor,E-G-B,m3 + P5,3도벽 + 5도벽,★,"m3 단3도, P5 완전5도"
+TRI-10,3화음층,TRI,B minor의 구성음은?,B minor,B-D-F#,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+TRI-11,3화음층,TRI,G minor의 구성음은?,G minor,G-Bb-D,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+TRI-12,3화음층,TRI,C minor의 구성음은?,C minor,C-Eb-G,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+TRI-13,3화음층,TRI,B diminished의 구성음은?,B diminished,B-D-F,m3 + d5,3도벽 + 5도벽,★★,"m3 단3도, d5 감5도"
+TRI-14,3화음층,TRI,F# diminished의 구성음은?,F# diminished,F#-A-C,m3 + d5,3도벽 + 5도벽,★★,"m3 단3도, d5 감5도"
+TRI-15,3화음층,TRI,C augmented의 구성음은?,C augmented,C-E-G#,M3 + A5,3도벽 + 5도벽,★★★,"M3 장3도, A5 증5도"
+TRI-16,3화음층,TRI,G augmented의 구성음은?,G augmented,G-B-D#,M3 + A5,3도벽 + 5도벽,★★★,"M3 장3도, A5 증5도"
+DIA-01,다이아토닉층,DIA,C장조의 I 코드는?,C Major,C-E-G,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+DIA-02,다이아토닉층,DIA,C장조의 ii 코드는?,D minor,D-F-A,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+DIA-03,다이아토닉층,DIA,C장조의 V 코드는?,G Major,G-B-D,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+DIA-04,다이아토닉층,DIA,C장조의 vii° 코드는?,B diminished,B-D-F,m3 + d5,3도벽 + 5도벽,★★★,"m3 단3도, d5 감5도"
+DIA-05,다이아토닉층,DIA,G장조의 I 코드는?,G Major,G-B-D,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+DIA-06,다이아토닉층,DIA,G장조의 ii 코드는?,A minor,A-C-E,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+DIA-07,다이아토닉층,DIA,G장조의 V 코드는?,D Major,D-F#-A,M3 + P5,3도벽 + 5도벽,★★,"M3 장3도, P5 완전5도"
+DIA-08,다이아토닉층,DIA,G장조의 vii° 코드는?,F# diminished,F#-A-C,m3 + d5,3도벽 + 5도벽,★★★,"m3 단3도, d5 감5도"
+DIA-09,다이아토닉층,DIA,F장조의 I 코드는?,F Major,F-A-C,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+DIA-10,다이아토닉층,DIA,F장조의 IV 코드는?,Bb Major,Bb-D-F,M3 + P5,3도벽 + 5도벽,★★,"M3 장3도, P5 완전5도"
+DIA-11,다이아토닉층,DIA,F장조의 V 코드는?,C Major,C-E-G,M3 + P5,3도벽 + 5도벽,★,"M3 장3도, P5 완전5도"
+DIA-12,다이아토닉층,DIA,F장조의 vi 코드는?,D minor,D-F-A,m3 + P5,3도벽 + 5도벽,★★,"m3 단3도, P5 완전5도"
+SEV-01,7화음층,SEV,Cmaj7의 구성음은?,Major 7th,C-E-G-B,M3 + P5 + M7,3도벽 + 5도벽 + 7도벽,★★★,"M3 장3도, P5 완전5도, M7 장7도"
+SEV-02,7화음층,SEV,Fmaj7의 구성음은?,Major 7th,F-A-C-E,M3 + P5 + M7,3도벽 + 5도벽 + 7도벽,★★★,"M3 장3도, P5 완전5도, M7 장7도"
+SEV-03,7화음층,SEV,G7의 구성음은?,Dominant 7th,G-B-D-F,M3 + P5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"M3 장3도, P5 완전5도, m7 단7도"
+SEV-04,7화음층,SEV,D7의 구성음은?,Dominant 7th,D-F#-A-C,M3 + P5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"M3 장3도, P5 완전5도, m7 단7도"
+SEV-05,7화음층,SEV,Am7의 구성음은?,Minor 7th,A-C-E-G,m3 + P5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"m3 단3도, P5 완전5도, m7 단7도"
+SEV-06,7화음층,SEV,Dm7의 구성음은?,Minor 7th,D-F-A-C,m3 + P5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"m3 단3도, P5 완전5도, m7 단7도"
+SEV-07,7화음층,SEV,Bm7b5의 구성음은?,Half-diminished 7th,B-D-F-A,m3 + d5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"m3 단3도, d5 감5도, m7 단7도"
+SEV-08,7화음층,SEV,F#m7b5의 구성음은?,Half-diminished 7th,F#-A-C-E,m3 + d5 + m7,3도벽 + 5도벽 + 7도벽,★★★,"m3 단3도, d5 감5도, m7 단7도"

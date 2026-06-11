@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="7" y="12" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="7" y="12" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="11.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="66.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-01</text>
+<text x="38.50" y="55.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">장3도</text>
+<rect x="74" y="12" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="74" y="12" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="78.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="133.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-02</text>
+<text x="105.50" y="55.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">단3도</text>
+<rect x="141" y="12" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="141" y="12" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="145.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="200.00" y="17.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-03</text>
+<text x="172.50" y="55.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">완전5도</text>
+<rect x="7" y="104" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="7" y="104" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="11.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="66.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-04</text>
+<text x="38.50" y="147.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">감5도</text>
+<rect x="74" y="104" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="74" y="104" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="78.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="133.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-05</text>
+<text x="105.50" y="147.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">증5도</text>
+<rect x="141" y="104" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="141" y="104" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="145.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="200.00" y="109.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-06</text>
+<text x="172.50" y="147.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">단7도</text>
+<rect x="7" y="196" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="7" y="196" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="11.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="66.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-07</text>
+<text x="38.50" y="239.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">장7도</text>
+<rect x="74" y="196" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="74" y="196" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="78.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="133.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-08</text>
+<text x="105.50" y="239.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">단3도</text>
+<rect x="141" y="196" width="63" height="88" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="141" y="196" width="63" height="8" rx="4" fill="#1D211F"/>
+<text x="145.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">BAT</text>
+<text x="200.00" y="201.40" font-size="3" font-weight="700" fill="#FFFFFF" text-anchor="end" font-family="Malgun Gothic, Arial">BAT-09</text>
+<text x="172.50" y="239.00" font-size="5.2" font-weight="800" fill="#1D211F" text-anchor="middle" font-family="Malgun Gothic, Arial">장3도</text>
+</svg>

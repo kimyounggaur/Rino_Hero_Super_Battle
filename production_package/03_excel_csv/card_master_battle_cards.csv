@@ -1,0 +1,37 @@
+﻿ID,유형,문제,정답
+BAT-01,INT,C-E는 몇 도?,장3도
+BAT-02,INT,A-C는 몇 도?,단3도
+BAT-03,INT,C-G는 몇 도?,완전5도
+BAT-04,INT,B-F는 몇 도?,감5도
+BAT-05,INT,C-G#은 몇 도?,증5도
+BAT-06,INT,G-F는 몇 도?,단7도
+BAT-07,INT,C-B는 몇 도?,장7도
+BAT-08,INT,D-F는 몇 도?,단3도
+BAT-09,INT,D-F#은 몇 도?,장3도
+BAT-10,INT,F-C는 몇 도?,완전5도
+BAT-11,INT,F#-C는 몇 도?,감5도
+BAT-12,INT,F-E는 몇 도?,장7도
+BAT-13,TRI,C Major의 구성음은?,C-E-G
+BAT-14,TRI,A minor의 구성음은?,A-C-E
+BAT-15,TRI,G Major의 구성음은?,G-B-D
+BAT-16,TRI,D minor의 구성음은?,D-F-A
+BAT-17,TRI,B diminished의 구성음은?,B-D-F
+BAT-18,TRI,C augmented의 구성음은?,C-E-G#
+BAT-19,TRI,D Major의 구성음은?,D-F#-A
+BAT-20,TRI,G minor의 구성음은?,G-Bb-D
+BAT-21,TRI,F Major의 구성음은?,F-A-C
+BAT-22,TRI,E minor의 구성음은?,E-G-B
+BAT-23,TRI,Bb Major의 구성음은?,Bb-D-F
+BAT-24,TRI,F# diminished의 구성음은?,F#-A-C
+BAT-25,DIA,C장조의 I 코드는?,"C Major, C-E-G"
+BAT-26,DIA,C장조의 ii 코드는?,"D minor, D-F-A"
+BAT-27,DIA,C장조의 V 코드는?,"G Major, G-B-D"
+BAT-28,DIA,C장조의 vii° 코드는?,"B diminished, B-D-F"
+BAT-29,DIA,G장조의 V 코드는?,"D Major, D-F#-A"
+BAT-30,DIA,F장조의 IV 코드는?,"Bb Major, Bb-D-F"
+BAT-31,SEV,Cmaj7의 구성음은?,C-E-G-B
+BAT-32,SEV,G7의 구성음은?,G-B-D-F
+BAT-33,SEV,Am7의 구성음은?,A-C-E-G
+BAT-34,SEV,Bm7b5의 구성음은?,B-D-F-A
+BAT-35,SEV,Major 7th 코드의 벽 공식은?,M3 + P5 + M7
+BAT-36,SEV,Dominant 7th 코드의 벽 공식은?,M3 + P5 + m7

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="45" y="12" width="120" height="72" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="45" y="12" width="120" height="8" rx="4" fill="#1D211F"/>
+<text x="50.00" y="17.40" font-size="3.2" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<rect x="53" y="24" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="30.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<text x="79.00" y="30.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">장3도</text>
+<rect x="53" y="36" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="42.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">벽</text>
+<text x="79.00" y="42.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">M3</text>
+<rect x="53" y="48" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="54.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">해설</text>
+<text x="79.00" y="54.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">M3 장3도</text>
+<rect x="45" y="100" width="120" height="72" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="45" y="100" width="120" height="8" rx="4" fill="#1D211F"/>
+<text x="50.00" y="105.40" font-size="3.2" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<rect x="53" y="112" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="118.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<text x="79.00" y="118.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">단3도</text>
+<rect x="53" y="124" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="130.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">벽</text>
+<text x="79.00" y="130.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">m3</text>
+<rect x="53" y="136" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="142.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">해설</text>
+<text x="79.00" y="142.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">m3 단3도</text>
+<rect x="45" y="188" width="120" height="72" rx="4" fill="#FFFFFF" stroke="#1D211F" stroke-width="0.7"/>
+<rect x="45" y="188" width="120" height="8" rx="4" fill="#1D211F"/>
+<text x="50.00" y="193.40" font-size="3.2" font-weight="700" fill="#FFFFFF" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<rect x="53" y="200" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="206.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">정답</text>
+<text x="79.00" y="206.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">완전5도</text>
+<rect x="53" y="212" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="218.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">벽</text>
+<text x="79.00" y="218.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">P5</text>
+<rect x="53" y="224" width="104" height="9" rx="2" fill="#F4F6F5"/>
+<text x="56.00" y="230.00" font-size="3" font-weight="700" fill="#66706B" text-anchor="start" font-family="Malgun Gothic, Arial">해설</text>
+<text x="79.00" y="230.00" font-size="3.3" font-weight="700" fill="#1D211F" text-anchor="start" font-family="Malgun Gothic, Arial">P5 완전5도</text>
+</svg>

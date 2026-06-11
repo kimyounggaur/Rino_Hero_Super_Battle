@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>하모니 타워: 코드 히어로 배틀</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PnP Prototype v0.1</p>
+        <h1>하모니 타워: 코드 히어로 배틀</h1>
+      </div>
+      <div class="toolbar" aria-label="인쇄 및 모드 선택">
+        <a class="button primary" href="game.html" title="화면 안에서 2~4인이 함께 플레이하는 디지털 게임">▶ 디지털 게임 플레이</a>
+        <label class="select-field">
+          <span>모드</span>
+          <select id="modeSelect">
+            <option value="intro">입문</option>
+            <option value="basic" selected>기본</option>
+            <option value="tournament">대회</option>
+            <option value="teacher">선생님</option>
+            <option value="all">전체</option>
+          </select>
+        </label>
+        <button class="button primary" type="button" data-print="active">현재 탭 인쇄</button>
+        <button class="button" type="button" data-print="all">전체 인쇄</button>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="프로토타입 보기">
+      <button class="tab active" type="button" data-tab="console">운영 콘솔</button>
+      <button class="tab" type="button" data-tab="layerCards">코드 층 카드</button>
+      <button class="tab" type="button" data-tab="battleCards">배틀 카드</button>
+      <button class="tab" type="button" data-tab="buildKit">보드·벽·토큰</button>
+      <button class="tab" type="button" data-tab="rules">룰북·정답지</button>
+      <button class="tab" type="button" data-tab="testing">테스트 기록</button>
+    </nav>
+
+    <main>
+      <section id="console" class="panel active" data-title="운영 콘솔">
+        <div class="console-grid">
+          <article class="tool-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Turn</p>
+              <h2>턴 진행</h2>
+            </div>
+            <ol id="turnSteps" class="step-list"></ol>
+            <div class="button-row">
+              <button class="button" type="button" id="resetSteps">초기화</button>
+              <button class="button primary" type="button" id="completeNext">다음 단계</button>
+            </div>
+          </article>
+
+          <article class="tool-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Dice</p>
+              <h2>멜로디 이동</h2>
+            </div>
+            <div class="die-readout" id="melodyResult">+1</div>
+            <p class="microcopy" id="melodyText">1층 올라감</p>
+            <button class="button primary wide" type="button" id="rollMelody">주사위 굴리기</button>
+            <div class="dice-strip" id="melodyFaces"></div>
+          </article>
+
+          <article class="tool-panel battle-tool">
+            <div class="panel-head">
+              <p class="eyebrow">Battle</p>
+              <h2>코드 배틀</h2>
+            </div>
+            <div id="battleDraw" class="battle-draw"></div>
+            <div class="score-grid">
+              <label>
+                공격 주사위
+                <input id="attackDie" type="number" min="1" max="6" value="3" />
+              </label>
+              <label>
+                공격 보너스
+                <select id="attackBonus">
+                  <option value="0">오답 +0</option>
+                  <option value="1">부분 +1</option>
+                  <option value="2" selected>완전 +2</option>
+                </select>
+              </label>
+              <label>
+                방어 주사위
+                <input id="defenseDie" type="number" min="1" max="6" value="3" />
+              </label>
+              <label>
+                방어 보너스
+                <select id="defenseBonus">
+                  <option value="0">오답 +0</option>
+                  <option value="1">부분 +1</option>
+                  <option value="2" selected>완전 +2</option>
+                </select>
+              </label>
+            </div>
+            <p class="winner-line" id="battleWinner">동점이면 방어자 승리</p>
+            <div class="button-row">
+              <button class="button" type="button" id="drawBattle">배틀 카드</button>
+              <button class="button primary" type="button" id="rollBattle">점수 계산</button>
+            </div>
+          </article>
+
+          <article class="tool-panel">
+            <div class="panel-head">
+              <p class="eyebrow">Deck</p>
+              <h2>사용 덱</h2>
+            </div>
+            <div id="deckStats" class="stat-grid"></div>
+            <div id="modeRules" class="mode-rules"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="layerCards" class="panel print-section" data-title="코드 층 카드">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">120mm x 72mm</p>
+            <h2>코드 층 카드 48장</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="카드 면 선택">
+            <button class="segment active" type="button" data-side="front">앞면</button>
+            <button class="segment" type="button" data-side="back">정답면</button>
+            <button class="segment" type="button" data-side="both">양면 보기</button>
+          </div>
+        </div>
+        <div id="layerCardCount" class="count-line"></div>
+        <div id="layerCardGrid" class="print-grid layer-grid"></div>
+      </section>
+
+      <section id="battleCards" class="panel print-section" data-title="배틀 카드">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">63mm x 88mm</p>
+            <h2>배틀 카드 36장</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="배틀 카드 면 선택">
+            <button class="segment active" type="button" data-battle-side="front">문제</button>
+            <button class="segment" type="button" data-battle-side="back">정답</button>
+            <button class="segment" type="button" data-battle-side="both">양면 보기</button>
+          </div>
+        </div>
+        <div id="battleCardGrid" class="print-grid battle-grid"></div>
+      </section>
+
+      <section id="buildKit" class="panel print-section" data-title="보드·벽·토큰">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Build Kit</p>
+            <h2>보드·벽·토큰</h2>
+          </div>
+        </div>
+        <div class="kit-block">
+          <h3>조성 보드판 3장</h3>
+          <div id="boardGrid" class="board-grid"></div>
+        </div>
+        <div class="kit-block page-break">
+          <h3>음정 벽 72장</h3>
+          <div id="wallGrid" class="wall-grid"></div>
+        </div>
+        <div class="kit-block page-break">
+          <h3>토큰·주사위·참고 카드</h3>
+          <div id="tokenGrid" class="token-grid"></div>
+          <div id="referenceCards" class="reference-grid"></div>
+        </div>
+      </section>
+
+      <section id="rules" class="panel print-section" data-title="룰북·정답지">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">A5 / A4</p>
+            <h2>룰북·정답지</h2>
+          </div>
+        </div>
+        <div class="rules-layout">
+          <article class="rulebook">
+            <h3>룰북 v0.1</h3>
+            <div id="rulebookContent"></div>
+          </article>
+          <article class="answer-book">
+            <h3>정답 소책자</h3>
+            <div id="answerBookContent"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="testing" class="panel print-section" data-title="테스트 기록">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Playtest</p>
+            <h2>테스트 기록지</h2>
+          </div>
+        </div>
+        <div class="testing-layout">
+          <article>
+            <h3>1차 룰 테스트 목표</h3>
+            <div id="testTargets"></div>
+          </article>
+          <article>
+            <h3>플레이테스트 기록</h3>
+            <div id="playtestSheet"></div>
+          </article>
+          <article>
+            <h3>블라인드 테스트 질문</h3>
+            <ol id="blindQuestions" class="question-list"></ol>
+          </article>
+          <article>
+            <h3>양산 전 검수</h3>
+            <ul id="productionChecklist" class="check-list"></ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
